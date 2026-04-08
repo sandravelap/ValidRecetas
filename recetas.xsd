@@ -3,9 +3,17 @@
     <xs:element name="recetario">
         <xs:complexType>
             <xs:sequence>
+                <xs:element name="telefono">
+                  <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                      <xs:pattern value="(0{2}|\+)[1-9][1-9]?\s[0-9]{9,10}"></xs:pattern>
+                    </xs:restriction>
+                  </xs:simpleType>
+                </xs:element>
+                <xs:element name="email"></xs:element>
                 <xs:element name="receta" minOccurs="1" maxOccurs="unbounded">
                   <xs:complexType>
-                    <xs:sequence>
+                    <xs:all>
                       <xs:element name="nombre" type="xs:string"/>
                       <xs:element name="tiempo_preparacion">
                         <xs:complexType>
@@ -16,6 +24,7 @@
                           </xs:simpleContent>
                         </xs:complexType>
                       </xs:element>
+                      <xs:element name = "facil" minOccurs="0" type="xs:boolean"></xs:element>
                       <xs:element name="ingredientes">
                         <xs:complexType>
                           <xs:sequence>
@@ -46,9 +55,18 @@
                           </xs:sequence>
                         </xs:complexType>
                       </xs:element>
-                    </xs:sequence>
+                    </xs:all>
                     <xs:attribute name="id" type="xs:string"/>
-                    <xs:attribute name ="categoria" type="xs:string"></xs:attribute>
+                    <xs:attribute name ="categoria">
+                      <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                          <xs:enumeration value="Desayuno"></xs:enumeration>
+                          <xs:enumeration value="Comida"></xs:enumeration>
+                          <xs:enumeration value="Cena"></xs:enumeration>
+                          <xs:enumeration value="Postre"></xs:enumeration>
+                        </xs:restriction>
+                      </xs:simpleType>
+                    </xs:attribute>
                   </xs:complexType>    
                 </xs:element>
             </xs:sequence>

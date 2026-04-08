@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <recetario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
  xsi:noNamespaceSchemaLocation="recetas.xsd">
-  <receta id="001" categoria="Desayuno">
+ <telefono>0022 1234567890</telefono> 
+ <email></email>
+ <receta id="001" categoria="Desayuno">
     <nombre>Pan con Aguacate y Huevo</nombre>
-    <tiempo_preparacion unidad="minutos">15</tiempo_preparacion>
     
     <ingredientes>
       <ingrediente cantidad="1">Pan integral</ingrediente>
@@ -11,7 +12,7 @@
       <ingrediente cantidad="1">Huevo</ingrediente>
       <ingrediente cantidad="al gusto">Sal y pimienta</ingrediente>
     </ingredientes>
-    
+    <tiempo_preparacion unidad="minutos">15</tiempo_preparacion>
     <instrucciones>
       <paso numero="1">Tostar la rebanada de pan.</paso>
       <paso numero="2">Machacar el aguacate y untarlo sobre el pan.</paso>
@@ -22,7 +23,7 @@
   <receta id="002" categoria="Postre">
     <nombre>Batido de Fresa</nombre>
     <tiempo_preparacion unidad="minutos">5</tiempo_preparacion>
-    <facil></facil>
+    <facil>false</facil>
     <ingredientes>
       <ingrediente cantidad="200g">Fresas frescas</ingrediente>
       <ingrediente cantidad="250ml">Leche o bebida vegetal</ingrediente>
