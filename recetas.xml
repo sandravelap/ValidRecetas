@@ -22,7 +22,7 @@
   <receta id="002" categoria="Postre">
     <nombre>Batido de Fresa</nombre>
     <tiempo_preparacion unidad="minutos">5</tiempo_preparacion>
-    
+    <facil></facil>
     <ingredientes>
       <ingrediente cantidad="200g">Fresas frescas</ingrediente>
       <ingrediente cantidad="250ml">Leche o bebida vegetal</ingrediente>
