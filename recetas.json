@@ -1,0 +1,49 @@
+{
+    "$id": "http://iessanalberto.com/schemas/recetas.json",
+    "$schema": "./recetasSchema.json",
+    "email":"usuario@gmail.com",
+    "telefono":"0022 1234567890",
+    "recetas":[
+        {
+            "id":"001",
+            "categoria":"Desayuno",
+            "nombre":"Pan con Aguacate y Huevo",
+            "tiempo_preparacion":"15",
+            "unidad_tiempo":"minutos",
+            "ingredientes":[
+                {"nombre":"Pan integral",
+                "cantidad":"1"
+                },
+                {"nombre":"Aguacate maduro",
+                "cantidad":"1/2"
+                }
+            ],
+            "instrucciones":[
+                {"numero":1,
+                "descripcion":"Tostar la rebanada de pan"
+                }
+            ]
+        },
+        {
+            "id":"002",
+            "categoria":"Postre",
+            "nombre":"Batido de Fresa",
+            "tiempo_preparacion":"5",
+            "unidad_tiempo":"minutos",
+            "facil":false,
+            "ingredientes":[
+                {"nombre":"Fresas frescas",
+                "cantidad":"200g"
+                },
+                {"nombre":"Leche",
+                "cantidad":"250ml"
+                }
+            ],
+            "instrucciones":[
+                {"numero":1,
+                "descripcion":"Lavar y desinfectar las fresas."
+                }
+            ]
+        }
+    ]
+}
