@@ -1,5 +1,66 @@
 {
- "$id": "http://iessanalberto.com/schemas/recetas.json" 
-
+ "$id": "http://iessanalberto.com/schemas/recetas.json" ,
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "properties": {
+    "email":{
+        "type":"string"
+    },
+    "telefono":{
+        "type":"string"
+    },
+    "recetas":{
+        "type":"array",
+        "items":{
+            "type":"object",
+            "properties":{
+                "id":{
+                    "type":"string"
+                },
+                "categoria":{
+                    "type":"string"
+                },
+                "nombre":{
+                    "type":"string"
+                },
+                "tiempo_preparacion":{
+                    "type":"string"
+                },
+                "unidad_tiempo":{
+                    "type":"string"
+                },
+                "facil":{
+                    "type":"boolean"
+                },
+                "ingredientes":{
+                    "type":"array",
+                    "items": {
+                        "type":"object",
+                        "properties": {
+                            "nombre":{
+                            "type":"string"
+                            },
+                            "cantidad":{
+                                "type":"string"
+                            }
+                        }
+                        
+                    }
+                },
+                "instrucciones":{
+                    "type":"array"
+                }
+            },
+            "required": [
+                "id","nombre","ingredientes","instrucciones"
+            ]
+        }
+    }
+},
+"required":[
+    "email",
+    "recetas"
+]
 }
+
 
